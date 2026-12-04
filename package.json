@@ -1,0 +1,15 @@
+{
+  "name": "studyforge-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend API, SQLite Database, Email Auth & AI Anti-Cheat Evaluation Engine",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}
